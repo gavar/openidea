@@ -2,7 +2,7 @@
   "appearance": {
     "accent": "#3871e1",
     "locale": "en",
-    "theme": "dark",
+    "theme": "plugin:longafter.islands-darcula/islands-darcula",
     "uiFontFamily": "Inter",
     "useCustomFont": true
   }

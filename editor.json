@@ -2220,6 +2220,7 @@
       }
     },
     "fallbackFont": "",
+    "fontFamily": "JetBrains Mono`",
     "fontSize": 12,
     "fontWeight": 500,
     "general": {
