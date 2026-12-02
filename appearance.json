@@ -3,7 +3,7 @@
     "accent": "#3871e1",
     "locale": "en",
     "theme": "dark",
-    "uiFontFamily": "Optima",
-    "useCustomFont": true
+    "uiFontFamily": "Inter",
+    "useCustomFont": false
   }
 }
