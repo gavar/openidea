@@ -4,6 +4,6 @@
     "locale": "en",
     "theme": "dark",
     "uiFontFamily": "Inter",
-    "useCustomFont": false
+    "useCustomFont": true
   }
 }
