@@ -1,0 +1,17 @@
+{
+  "console": {
+    "softWrap": false
+  },
+  "files": {
+    "ensureFinalNewline": true,
+    "trimTrailingWhitespace": true
+  },
+  "general": {
+    "confirmExit": false
+  },
+  "vcs": {
+    "git": {
+      "cliStatus": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "appearance": {
+    "accent": "#3871e1",
+    "locale": "en",
+    "theme": "dark",
+    "uiFontFamily": "JetBrains Mono",
+    "useCustomFont": false
+  }
+}

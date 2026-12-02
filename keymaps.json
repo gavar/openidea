@@ -1,0 +1,66 @@
+{
+  "customKeymaps": {
+    "custom.custom": {
+      "name": "Custom",
+      "overrides": {},
+      "parent": "intellij-macos"
+    },
+    "custom.default-for-windows-copy": {
+      "name": "Default for Windows copy",
+      "overrides": {},
+      "parent": "intellij-windows"
+    },
+    "custom.intellij-copy": {
+      "name": "IntelliJ copy",
+      "overrides": {},
+      "parent": "intellij-windows"
+    },
+    "custom.intellij-custom": {
+      "name": "IntelliJ Custom",
+      "overrides": {},
+      "parent": "intellij-windows"
+    },
+    "custom.intellij-mac": {
+      "name": "IntelliJ Mac",
+      "overrides": {
+        "refactor.safeDelete": [
+          "Meta+Delete",
+          "Alt+Meta+Backspace"
+        ],
+        "vcs.branches": [
+          "Ctrl+Shift+`"
+        ],
+        "vcs.log.focusTextFilter": [
+          "Meta+L"
+        ]
+      },
+      "parent": "intellij-macos"
+    },
+    "custom.intellij-win": {
+      "name": "IntelliJ Win",
+      "overrides": {},
+      "parent": "intellij-windows"
+    },
+    "custom.r": {
+      "name": "R#",
+      "overrides": {
+        "code.smartTypeCompletion": [
+          "Alt+Shift+Space",
+          "Ctrl+Alt+Space"
+        ]
+      },
+      "parent": "intellij-macos"
+    },
+    "custom.resharper-copy": {
+      "name": "ReSharper copy",
+      "overrides": {},
+      "parent": "intellij-macos"
+    },
+    "custom.windows-copy": {
+      "name": "Windows copy",
+      "overrides": {},
+      "parent": "intellij-windows"
+    }
+  },
+  "keymap": "custom.intellij-mac"
+}
