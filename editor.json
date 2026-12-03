@@ -1,4 +1,7 @@
 {
+  "actionsOnSave": {
+    "optimizeImports": true
+  },
   "editor": {
     "appearance": {
       "indentGuides": true,
@@ -2223,6 +2226,7 @@
     "fontFamily": "JetBrains Mono`",
     "fontSize": 12,
     "fontWeight": 500,
+    "formatOnSave": true,
     "general": {
       "removeTrailingBlankLines": true,
       "scrollPastEnd": true,
