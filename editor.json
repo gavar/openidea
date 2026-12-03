@@ -2235,7 +2235,10 @@
     },
     "lineHeight": 20,
     "showWhitespace": false,
-    "softWrap": false
+    "softWrap": false,
+    "tabs": {
+      "previewTab": false
+    }
   },
   "inspections": {
     "default": {}
