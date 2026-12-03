@@ -1,3 +1,4 @@
 {
+  "openidea.projectTree.options": "{\"showUnityMeta\":false,\"showUnityGenerated\":false,\"showHidden\":false,\"showExcluded\":true,\"compact\":true,\"foldersFirst\":true,\"sortBy\":\"name\",\"autoscrollFromSource\":true,\"autoscrollToSource\":false,\"singleClickOpen\":true,\"singleClickExpand\":false,\"showMembers\":false,\"showRootPaths\":true,\"showFileDetails\":false,\"showScratches\":true,\"horizontalScroll\":true}",
   "openidea.vim.v1": "{\"enabled\":false,\"handlers\":{}}"
 }
