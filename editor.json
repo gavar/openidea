@@ -11,11 +11,11 @@
     "boldFontWeight": 700,
     "colorOverrides": {
       "custom-c213204d-782a-43e0-b459-444fb4e338f4": {
-        "csharp.functionCall": {
-          "foreground": "#ffc66d"
-        },
         "csharp.lineComment": {
           "italic": true
+        },
+        "functionCall": {
+          "foreground": "#ffc66d"
         },
         "lineComment": {
           "italic": true
