@@ -23,6 +23,10 @@
     "custom.intellij-mac": {
       "name": "IntelliJ Mac",
       "overrides": {
+        "code.deleteLine": [
+          "Meta+Backspace",
+          "Shift+Delete"
+        ],
         "refactor.safeDelete": [
           "Meta+Delete",
           "Alt+Meta+Backspace"
