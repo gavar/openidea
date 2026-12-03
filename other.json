@@ -14,7 +14,8 @@
   },
   "vcs": {
     "git": {
-      "cliStatus": true
+      "cliStatus": true,
+      "stagingArea": true
     }
   }
 }
