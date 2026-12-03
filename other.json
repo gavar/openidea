@@ -1,4 +1,7 @@
 {
+  "agents": {
+    "sendWith": "modEnter"
+  },
   "console": {
     "softWrap": false
   },
