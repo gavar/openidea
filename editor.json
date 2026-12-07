@@ -2233,6 +2233,9 @@
       "softWrapFiles": "*.md; *.txt; *.rst; *.adoc; *.sh",
       "stripTrailingScope": "all"
     },
+    "inlay": {
+      "types": false
+    },
     "lineHeight": 20,
     "showWhitespace": false,
     "softWrap": false,
